@@ -1,0 +1,17 @@
+{
+    "biodata_siswa": {
+        "nama": "Noviana Putri Hanifah",
+         "nis": "********",
+         "kelas": "XII PPLG 2",
+         "jurusan":"PPLG(Pembangkit Perangkat Lunak dan Gim",
+         "sekolah": "SMK Marhas Margahayu",
+         "tempat_tanggal_lahir": "Garut 14 November 2009",
+         "jenis kelamin": "perempuan",
+         "agama": "islam",
+         "alamat": "sadang blok ransel",
+         "telepon": "082130473700",
+         "hobi": "tidur, makan, masak",
+         "cita_cita": "--",
+         "email": "putrimarhas325@gmail.com"
+    }
+}
